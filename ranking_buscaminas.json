@@ -1,0 +1,18 @@
+[
+  {
+    "playerName": "Alex",
+    "bestTime": 42
+  },
+  {
+    "playerName": "Marta",
+    "bestTime": 55
+  },
+  {
+    "playerName": "Kevin",
+    "bestTime": 63
+  },
+  {
+    "playerName": "Laura",
+    "bestTime": 78
+  }
+]
